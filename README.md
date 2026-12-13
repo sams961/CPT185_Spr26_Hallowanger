@@ -1,2 +1,2 @@
-# CPT185_Spr26_Hallowanger
-CPT 185 Visual Basic Cookie Sales Assignment
+# CPT185_Spr26_Hallowanger C11 - Cookie Sales
+This program allows users to keep track of weekly cookie sales using a SQL Server database. The user can enter or modify the number of boxes of Chocolate Chip, Peanut Butter, and Pecan cookies sold each week. The program displays the sales information in a table and allows users to save their changes so the updated records are available the next time the application is opened.
